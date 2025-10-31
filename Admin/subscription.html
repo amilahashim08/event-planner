@@ -4,14 +4,14 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-    <link rel="apple-touch-icon" sizes="76x76" href="../assets/images/6.svg" />
-      <link rel="icon" type="image/png" href="../assets/images/sa.bbi.svg" />
-     <title>Event Management</title>
+    <link rel="apple-touch-icon" sizes="76x76" href="./assets/images/6.svg" />
+    <link rel="icon" type="image/png" href="./assets/images/sa.bbi.svg" />
+    <title>Event Management</title>
     <link href="https://fonts.googleapis.com/css?family=Inter:300,400,500,600,700,800" rel="stylesheet" />
     <link href="https://demos.creative-tim.com/argon-dashboard-pro/assets/css/nucleo-icons.css" rel="stylesheet" />
     <link href="https://demos.creative-tim.com/argon-dashboard-pro/assets/css/nucleo-svg.css" rel="stylesheet" />
     <script src="https://kit.fontawesome.com/42d5adcbca.js" crossorigin="anonymous"></script>
-    <link id="pagestyle" href="../../assets/css/soft-ui-dashboard.css?v=1.2.0" rel="stylesheet" />
+    <link id="pagestyle" href="./assets/css/soft-ui-dashboard.css?v=1.2.0" rel="stylesheet" />
     <script defer data-site="YOUR_DOMAIN_HERE" src="https://api.nepcha.com/js/nepcha-analytics.js"></script>
     <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.10.5/font/bootstrap-icons.min.css"
         rel="stylesheet" />
@@ -19,11 +19,11 @@
 
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet" />
 
-    <link rel="stylesheet" href="../assets/css/style.css" />
+    <link rel="stylesheet" href="./assets/css/style.css" />
     <style>
         .nav-link {
             display: block;
-            /* padding: var(--bs-nav-link-padding-y) var(--bs-nav-link-padding-x); */
+            padding: var(--bs-nav-link-padding-y) var(--bs-nav-link-padding-x);
             font-size: var(--bs-nav-link-font-size);
             font-weight: var(--bs-nav-link-font-weight);
             color: var(--bs-nav-link-color);
@@ -119,20 +119,25 @@
         .tooltip-menu a span {
             color: #000;
         }
+
+        .card .card-header {
+            padding: 1.1rem;
+            margin-inline: 44px;
+        }
     </style>
 </head>
 
 <body class="g-sidenav-show" style="background-color: #F1EDE1 !important;">
-    <aside class="sidenav navbar navbar-vertical navbar-expand-xs border-0 border-radius-xl my-3 fixed-start  "
+    <aside class="sidenav navbar navbar-vertical navbar-expand-xs border-0 border-radius-xl  fixed-start  "
         id="sidenav-main">
 
         <div class="sidenav-header">
-            <img src="../assets/images/close-icon.png" alt="" class="position-absolute d-xl-none end-0 top-0 m-3"
+            <img src="./assets/images/close-icon.png" alt="" class="position-absolute d-xl-none end-0 top-0 m-3"
                 id="closeSidebar" />
-            <i class="fas fa-times p-3 cursor-pointer text-secondary opacity-5 position-absolute end-0 top-0 d-none d-xl-none"
+            <i class="fas fa-times cursor-pointer text-secondary opacity-5 position-absolute end-0 top-0 d-none d-xl-none"
                 aria-hidden="true" id="iconSidenav"></i>
             <a class="navbar-brand m-0 d-flex justify-content-center" href="index.html">
-                <img src="../assets/images/sa.bbi.svg" class="navbar-brand-img h-100 custom-logo" alt="main_logo" />
+                <img src="./assets/images/sa.bbi.svg" class="navbar-brand-img h-80 custom-logo" alt="main_logo" />
             </a>
         </div>
         <div class="collapse navbar-collapse w-auto h-auto " id="sidenav-collapse-main">
@@ -140,37 +145,37 @@
                 <li class="nav-item">
                     <a href="dashboard.html" class="nav-link " aria-controls="dashboardsExamples" role="button">
                         <div class="custom-icon-container">
-                            <img src="../assets/images/dashboard-unselect.svg" alt="" c />
+                            <img src="./assets/images/dashboard-unselect.svg" alt="" />
                         </div>
                         <span class="nav-link-text ms-1">Dashboard</span>
                     </a>
                 </li>
-                <li class="nav-item">
-                    <a href="event-planner.html" class="nav-link active" aria-controls="dashboardsExamples"
+               <li class="nav-item">
+                    <a href="event-planner.html" class="nav-link " aria-controls="dashboardsExamples"
                         role="button">
                         <div class="custom-icon-container">
-                            <img src="../assets/images/CRM (1).svg" alt="" />
+                            <img src="./assets/images/CRM.svg" alt="" />
                         </div>
                         <span class="nav-link-text ms-1">Event Planners</span>
                     </a>
                 </li>
                 <li class="nav-item">
-                    <a href="subscription.html" class="nav-link" aria-controls="dashboardsExamples" role="button">
+                    <a href="subscription.html" class="nav-link active" aria-controls="dashboardsExamples" role="button">
                         <div class="custom-icon-container">
-                            <img src="../assets/images/CRM-1.svg" alt="" />
+                            <img src="./assets/images/CRM (2).svg" alt="" />
                         </div>
                         <span class="nav-link-text ms-1">Subscriptions</span>
                     </a>
                 </li>
 
-               <li class="nav-item">
-          <a href="setting.html" class="nav-link" aria-controls="dashboardsExamples" role="button">
-            <div class="custom-icon-container">
-              <img src="../assets/images/Settings.svg" alt="" />
-            </div>
-            <span class="nav-link-text ms-1">Settings</span>
-          </a>
-        </li>
+                <li class="nav-item">
+                    <a href="setting.html" class="nav-link" aria-controls="dashboardsExamples" role="button">
+                        <div class="custom-icon-container">
+                            <img src="./assets/images/Settings.svg" alt="" />
+                        </div>
+                        <span class="nav-link-text ms-1">Settings</span>
+                    </a>
+                </li>
             </ul>
         </div>
     </aside>
@@ -228,7 +233,7 @@
                                         <div class="d-flex py-2">
                                             <div
                                                 class="avatar avatar-md bg-light  me-3 align-items-center text-cneter rounded-circle my-auto">
-                                                <img src="../assets/images/background-1.png" />
+                                                <img src="./assets/images/background-1.png" />
                                             </div>
                                             <div class="d-flex flex-column justify-content-center">
                                                 <h6 class="text-sm font-weight-normal mb-1">
@@ -247,7 +252,7 @@
                                         <div class="d-flex py-2">
                                             <div
                                                 class="avatar avatar-md bg-light  me-3 align-items-center text-cneter rounded-circle my-auto">
-                                                <img src="../assets/images/background-2.png" />
+                                                <img src="./assets/images/background-2.png" />
                                             </div>
                                             <div class="d-flex flex-column justify-content-center">
                                                 <h6 class="text-sm font-weight-normal mb-1">
@@ -266,7 +271,7 @@
                                         <div class="d-flex py-2">
                                             <div
                                                 class="avatar avatar-md bg-light  me-3 align-items-center text-cneter rounded-circle my-auto">
-                                                <img src="../assets/images/background-3.png" />
+                                                <img src="./assets/images/background-3.png" />
                                             </div>
                                             <div class="d-flex flex-column justify-content-center">
                                                 <h6 class="text-sm font-weight-normal mb-1">
@@ -287,7 +292,7 @@
 
                                             <div
                                                 class="avatar avatar-md bg-light  me-3 align-items-center text-cneter rounded-circle my-auto">
-                                                <img src="../assets/images/background-4.png" />
+                                                <img src="./assets/images/background-4.png" />
                                             </div>
 
                                             <div class="d-flex flex-column justify-content-center">
@@ -307,7 +312,7 @@
                                         <div class="d-flex py-2">
                                             <div
                                                 class="avatar avatar-md bg-light  me-3 align-items-center text-cneter rounded-circle my-auto">
-                                                <img src="../assets/images/background-3.png" />
+                                                <img src="./assets/images/background-3.png" />
                                             </div>
 
                                             <div class="d-flex flex-column justify-content-center">
@@ -344,7 +349,7 @@
                             <a href="#" class="nav-link w-100" id="profileDropdown" data-bs-toggle="dropdown"
                                 aria-expanded="false">
                                 <div class="avatar avatar-md bg-light align-items-center text-center rounded-circle">
-                                    <img src="../assets/images/background.png" />
+                                    <img src="./assets/images/background.png" />
                                 </div>
                             </a>
                             <ul class="dropdown-menu dropdown-menu-end px-2  me-sm-3 mt-1 custom-dropdown-position"
@@ -352,7 +357,7 @@
                                 <li class="mb-2">
                                     <a class="dropdown-item border-radius-md" href="index.html">
                                         <div class="d-flex align-items-center">
-                                            <img src="../assets/images/logout-icon.png" alt="Logout" class="me-2">
+                                            <img src="./assets/images/logout-icon.png" alt="Logout" class="me-2">
                                             <span>Logout</span>
                                         </div>
                                     </a>
@@ -370,167 +375,121 @@
             <div class="card p-4">
                 <div class="d-lg-flex">
                     <div>
-                        <h5 class="mb-0">Event Planner</h5>
+                        <h5 class="mb-0">Subscriptions</h5>
+                    </div>
+
+                </div>
+                <h6>Charge per event :</h6>
+                <div class="d-lg-flex">
+                    <div class="col-10 col-md-11">
+                        <input type="text" class="form-control" placeholder="Collins"
+                            style="background-color: #f0f0f021;" />
                     </div>
                     <div class="ms-auto">
-                        <div class="input-group me-1 w-100 w-md-auto">
-                            <span class="input-group-text" id="basic-addon1">
-                                <i class="bi bi-search"></i>
-                            </span>
-                            <input type="text" class="form-control" placeholder="Type here..." />
+                        <button class="btn  btn-md btn-dark">Save </button>
+                    </div>
+                </div>
+                <div class="p-3" style="background-color: #F1EDE1;">
+                    <div class="d-flex justify-content-center flex-wrap">
+                        <div class="col-md-3">
+                            <div class="card pricing-card shadow-sm">
+                                <!-- Header -->
+                               <div class="card-header text-white position-relative card-header-custom">
+  <h5 class="mb-0 text-center w-100 cursor-pointer"
+      title="Edit Title"
+      onclick="window.location.href = 'subscription-detail.html'">
+    Basic ✏️
+  </h5>
+</div>
+
+
+                                <!-- Image -->
+                                <div class="position-relative">
+                                    <img src="./assets/images/subscription-card.png" class="card-img-top"
+                                        alt="basic-bg" style="    margin-top: -100px;" />
+                                    <!-- Circle Price -->
+                                    <div class="price-circle text-center">
+                                        <span class="price-amount text-xl">$10</span>
+                                        <span class="d-block price-subtext">per month</span>
+                                    </div>
+                                </div>
+
+                                <!-- Body -->
+                                <div class="card-body text-center mt-8 mb-5 pt-3">
+                                    <h5 class="fw-bold text-dark font-weight-bolder mb-1">Can Manages Upto :</h5>
+                                    <p class="text-muted m-0 fw-semibold"><em>05 Events</em></p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="card pricing-card shadow-sm">
+                                <!-- Header -->
+                              <div class="card-header text-white position-relative card-header-custom">
+  <h5 class="mb-0 text-center w-100 cursor-pointer"
+      title="Edit Title"
+      onclick="window.location.href = 'subscription-detail.html'">
+    Pro ✏️
+  </h5>
+</div>
+
+
+                                <!-- Image -->
+                                <div class="position-relative">
+                                    <img src="./assets/images/subscription-card.png" class="card-img-top"
+                                        alt="basic-bg" style="    margin-top: -100px;" />
+                                    <!-- Circle Price -->
+                                    <div class="price-circle text-center">
+                                        <span class="price-amount text-xl">$50</span>
+                                        <span class="d-block price-subtext">per month</span>
+                                    </div>
+                                </div>
+
+                                <!-- Body -->
+                                <div class="card-body text-center mt-8 mb-5 pt-3">
+                                    <h5 class="fw-bold text-dark font-weight-bolder mb-1">Can Manages Upto :</h5>
+                                    <p class="text-muted m-0 fw-semibold"><em>10 Events</em></p>
+                                </div>
+                            </div>
+                        </div>
+                       <div class="col-md-3">
+                            <div class="card pricing-card shadow-sm">
+                                <!-- Header -->
+                         <div class="card-header text-white position-relative card-header-custom">
+  <h5 class="mb-0 text-center w-100 cursor-pointer"
+      title="Edit Title"
+      onclick="window.location.href = 'subscription-detail.html'">
+    Elite ✏️
+  </h5>
+</div>
+
+                                <!-- Image -->
+                                <div class="position-relative">
+                                    <img src="./assets/images/subscription-card.png" class="card-img-top"
+                                        alt="basic-bg" style="    margin-top: -100px;" />
+                                    <!-- Circle Price -->
+                                    <div class="price-circle text-center">
+                                        <span class="price-amount text-xl">$80</span>
+                                        <span class="d-block price-subtext">per month</span>
+                                    </div>
+                                </div>
+
+                                <!-- Body -->
+                                <div class="card-body text-center mt-8 mb-5 pt-3">
+                                    <h5 class="fw-bold text-dark font-weight-bolder mb-1">Can Manages Upto :</h5>
+                                    <p class="text-muted m-0 fw-semibold"><em>20 Events</em></p>
+                                </div>
+                            </div>
                         </div>
                     </div>
                 </div>
-                <div class="table-responsive">
-                    <table class="table table-flush h-400" id="products-list">
-                        <thead class="thead-light">
-                            <tr>
-                                <th class="text-dark opacity-9 italic">ID</th>
-                                <th class="text-dark opacity-9 ittalic">First Name</th>
-                                <th class="text-dark opacity-9 italic">Last Name</th>
-                                <th class="text-dark opacity-9 italic">Email</th>
-                                <th class="text-dark opacity-9 italic">Company Name</th>
-                                <th class="text-dark opacity-9 italic">Subscribed Package</th>
-                                <th class="text-dark opacity-9 italic">Additional Events</th>
-                                <th class="text-dark opacity-9 italic">Remianing Events</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td class="text-sm">1234</td>
-                                <td class="text-sm">Marie</td>
-                                <td class="text-sm">Coleman</td>
-                                <td class="text-sm">tyler@gmail.com</td>
-                                <td class="text-sm">Rose Blooms Co</td>
-                                <td class="text-sm"> <span class="badge badge-info w-md-60">Basic Plan</span></td>
-                                <td class="text-sm">10 Events</td>
-                                <td class="text-sm">10 Events</td>
-                            </tr>
-                            <tr>
-                                <td class="text-sm">1234</td>
-                                <td class="text-sm">Marie</td>
-                                <td class="text-sm">Coleman</td>
-                                <td class="text-sm">tyler@gmail.com</td>
-                                <td class="text-sm">Rose Blooms Co</td>
-                                <td class="text-sm"> <span class="badge badge-danger w-md-60">Pro Plan</span></td>
-                                <td class="text-sm">10 Events</td>
-                                <td class="text-sm">10 Events</td>
-                            </tr>
 
-                            <tr>
-                                <td class="text-sm">1234</td>
-                                <td class="text-sm">Marie</td>
-                                <td class="text-sm">Coleman</td>
-                                <td class="text-sm">tyler@gmail.com</td>
-                                <td class="text-sm">Rose Blooms Co</td>
-                                <td class="text-sm"> <span class="badge badge-success w-md-60">Elite Plan</span></td>
-                                <td class="text-sm">10 Events</td>
-                                <td class="text-sm">10 Events</td>
-                            </tr>
-                            <tr>
-                                <td class="text-sm">1234</td>
-                                <td class="text-sm">Marie</td>
-                                <td class="text-sm">Coleman</td>
-                                <td class="text-sm">tyler@gmail.com</td>
-                                <td class="text-sm">Rose Blooms Co</td>
-                                <td class="text-sm"> <span class="badge badge-info w-md-60">Basic Plan</span></td>
-                                <td class="text-sm">10 Events</td>
-                                <td class="text-sm">10 Events</td>
-                            </tr>
-                            <tr>
-                                <td class="text-sm">1234</td>
-                                <td class="text-sm">Marie</td>
-                                <td class="text-sm">Coleman</td>
-                                <td class="text-sm">tyler@gmail.com</td>
-                                <td class="text-sm">Rose Blooms Co</td>
-                                <td class="text-sm"> <span class="badge badge-danger w-md-60">Pro Plan</span></td>
-                                <td class="text-sm">10 Events</td>
-                                <td class="text-sm">10 Events</td>
-                            </tr>
-
-                            <tr>
-                                <td class="text-sm">1234</td>
-                                <td class="text-sm">Marie</td>
-                                <td class="text-sm">Coleman</td>
-                                <td class="text-sm">tyler@gmail.com</td>
-                                <td class="text-sm">Rose Blooms Co</td>
-                                <td class="text-sm"> <span class="badge badge-success w-md-60">Elite Plan</span></td>
-                                <td class="text-sm">10 Events</td>
-                                <td class="text-sm">10 Events</td>
-                            </tr>
-                            <tr>
-                                <td class="text-sm">1234</td>
-                                <td class="text-sm">Marie</td>
-                                <td class="text-sm">Coleman</td>
-                                <td class="text-sm">tyler@gmail.com</td>
-                                <td class="text-sm">Rose Blooms Co</td>
-                                <td class="text-sm"> <span class="badge badge-info w-md-60">Basic Plan</span></td>
-                                <td class="text-sm">10 Events</td>
-                                <td class="text-sm">10 Events</td>
-                            </tr>
-                            <tr>
-                                <td class="text-sm">1234</td>
-                                <td class="text-sm">Marie</td>
-                                <td class="text-sm">Coleman</td>
-                                <td class="text-sm">tyler@gmail.com</td>
-                                <td class="text-sm">Rose Blooms Co</td>
-                                <td class="text-sm"> <span class="badge badge-danger w-md-60">Pro Plan</span></td>
-                                <td class="text-sm">10 Events</td>
-                                <td class="text-sm">10 Events</td>
-                            </tr>
-
-                            <tr>
-                                <td class="text-sm">1234</td>
-                                <td class="text-sm">Marie</td>
-                                <td class="text-sm">Coleman</td>
-                                <td class="text-sm">tyler@gmail.com</td>
-                                <td class="text-sm">Rose Blooms Co</td>
-                                <td class="text-sm"> <span class="badge badge-success w-md-60">Elite Plan</span></td>
-                                <td class="text-sm">10 Events</td>
-                                <td class="text-sm">10 Events</td>
-                            </tr>
-                            <tr>
-                                <td class="text-sm">1234</td>
-                                <td class="text-sm">Marie</td>
-                                <td class="text-sm">Coleman</td>
-                                <td class="text-sm">tyler@gmail.com</td>
-                                <td class="text-sm">Rose Blooms Co</td>
-                                <td class="text-sm"> <span class="badge badge-info w-md-60">Basic Plan</span></td>
-                                <td class="text-sm">10 Events</td>
-                                <td class="text-sm">10 Events</td>
-                            </tr>
-                            <tr>
-                                <td class="text-sm">1234</td>
-                                <td class="text-sm">Marie</td>
-                                <td class="text-sm">Coleman</td>
-                                <td class="text-sm">tyler@gmail.com</td>
-                                <td class="text-sm">Rose Blooms Co</td>
-                                <td class="text-sm"> <span class="badge badge-danger w-md-60">Pro Plan</span></td>
-                                <td class="text-sm">10 Events</td>
-                                <td class="text-sm">10 Events</td>
-                            </tr>
-
-                            <tr>
-                                <td class="text-sm">1234</td>
-                                <td class="text-sm">Marie</td>
-                                <td class="text-sm">Coleman</td>
-                                <td class="text-sm">tyler@gmail.com</td>
-                                <td class="text-sm">Rose Blooms Co</td>
-                                <td class="text-sm"> <span class="badge badge-success w-md-60">Elite Plan</span></td>
-                                <td class="text-sm">10 Events</td>
-                                <td class="text-sm">10 Events</td>
-                            </tr>
-                        </tbody>
-
-                    </table>
-                </div>
             </div>
             <div class="modal fade w-1000" id="AcceptModal" tabindex="-1" aria-labelledby="addContentModalLabel"
                 aria-hidden="true">
                 <div class="modal-dialog modal-dialog-centered">
                     <div class="modal-content" style="overflow: hidden; border: none">
                         <div class="d-flex flex-column align-items-center pt-5 pb-3 px-3">
-                            <img src="../assets/images/checked.png" alt="" class="w-20" />
+                            <img src="./assets/images/checked.png" alt="" class="w-20" />
                             <b class="mb-0 mt-3 text-dark"
                                 style=" font-size: 22px; text-align: center;    font-weight: 600;">
                                 "Connection request has been<br /> accepted Successfully"
@@ -552,7 +511,7 @@
                     <div class="modal-content" style="overflow: hidden; border: none">
                         <div class="modal-header d-flex justify-content-between align-items-center">
                             <h5 class="modal-title" id="addContentModalLabel">Reject Request</h5>
-                            <img src="../assets/images/close-icon.png" data-bs-dismiss="modal" aria-label="Close"
+                            <img src="./assets/images/close-icon.png" data-bs-dismiss="modal" aria-label="Close"
                                 style="cursor: pointer" alt="" />
                         </div>
                         <div class="modal-body">
@@ -574,17 +533,17 @@
     </main>
 
 
-    <script src="../../assets/js/core/popper.min.js"></script>
-    <script src="../../assets/js/core/bootstrap.min.js"></script>
-    <script src="../../assets/js/plugins/perfect-scrollbar.min.js"></script>
-    <script src="../../assets/js/plugins/smooth-scrollbar.min.js"></script>
-    <script src="../../assets/js/plugins/dragula/dragula.min.js"></script>
-    <script src="../../assets/js/plugins/jkanban/jkanban.js"></script>
-    <script src="../../assets/js/plugins/chartjs.min.js"></script>
-    <script src="../../assets/js/plugins/threejs.js"></script>
-    <script src="../../assets/js/plugins/orbit-controls.js"></script>
-    <script src="../../assets/js/plugins/flatpickr.min.js"></script>
-    <script src="../../assets/js/plugins/datatables.js"></script>
+    <script src="./assets/js/core/popper.min.js"></script>
+    <script src="./assets/js/core/bootstrap.min.js"></script>
+    <script src="./assets/js/plugins/perfect-scrollbar.min.js"></script>
+    <script src="./assets/js/plugins/smooth-scrollbar.min.js"></script>
+    <script src="./assets/js/plugins/dragula/dragula.min.js"></script>
+    <script src="./assets/js/plugins/jkanban/jkanban.js"></script>
+    <script src="./assets/js/plugins/chartjs.min.js"></script>
+    <script src="./assets/js/plugins/threejs.js"></script>
+    <script src="./assets/js/plugins/orbit-controls.js"></script>
+    <script src="./assets/js/plugins/flatpickr.min.js"></script>
+    <script src="./assets/js/plugins/datatables.js"></script>
 
     <script>
         if (document.getElementById('products-list')) {
@@ -629,7 +588,7 @@
         }
     </script>
     <script async defer src="https://buttons.github.io/buttons.js"></script>
-    <script src="../../assets/js/soft-ui-dashboard.min.js?v=1.2.0"></script>
+    <script src="./assets/js/soft-ui-dashboard.min.js?v=1.2.0"></script>
 </body>
 
 </html>
